@@ -1,0 +1,5 @@
+print("hello")
+print("Thank you")
+print("hi")
+print("hello buddy")
+print("fine")
